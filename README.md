@@ -1,17 +1,31 @@
-# atividade2_firebase
+# Atividade 2 — Flutter e Firebase
 
-A new Flutter project.
+Projeto desenvolvido como parte das atividades acadêmicas de Aplicações Móveis II.
 
-## Getting Started
+## Repositório
 
-This project is a starting point for a Flutter application.
+**Projeto:** atividade2-firebase
 
-A few resources to get you started if this is your first Flutter project:
+**Tecnologia:** Flutter
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Branches do projeto
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+O repositório possui duas branches publicadas no GitHub:
+
+| Branch | Descrição |
+|---|---|
+| `main` | Branch principal do projeto Flutter. |
+| `semana2` | Branch destinada ao desenvolvimento das atividades da Semana 2. |
+
+### Acessar as branches
+
+- [main](https://github.com/eliasspeed208-byte/atividade2-firebase/tree/main)
+- [semana2](https://github.com/eliasspeed208-byte/atividade2-firebase/tree/semana2)
+
+## Estrutura do projeto
+
+Projeto inicial criado com Flutter SDK, contendo as pastas e arquivos de configuração necessários para o desenvolvimento do aplicativo.
+
+## Autor
+
+Elias Gonçalves
