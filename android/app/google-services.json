@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "692051915335",
+    "project_id": "atividade2-firebase-4f7a4",
+    "storage_bucket": "atividade2-firebase-4f7a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692051915335:android:f21b7afacab6a8d22ef762",
+        "android_client_info": {
+          "package_name": "com.example.atividade2_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz_6dMDUBf-fG8YaGpLAyO7VLUuglxxYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
